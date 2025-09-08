@@ -1,0 +1,133 @@
+ AdGuard Home Filters to Block Twitch Uploads
+# Add these rules to your AdGuard Home custom filtering rules
+
+# Block Twitch upload endpoints
+||upload.twitch.tv^
+||ingest.twitch.tv^
+||video-upload.twitch.tv^
+||uploads.twitch.tv^
+
+# Block Twitch streaming/broadcast infrastructure
+||live.twitch.tv^
+||broadcast.twitch.tv^
+||rtmp.twitch.tv^
+||ingest-rtmp.twitch.tv^
+
+# Block specific ingest servers (used for streaming)
+||live-video.twitch.tv^
+||video-edge.twitch.tv^
+||video-weaver.twitch.tv^
+
+# Block Twitch API endpoints related to uploads and streaming
+||api.twitch.tv^$path=/helix/streams
+||api.twitch.tv^$path=/helix/videos
+||api.twitch.tv^$path=/helix/clips
+||gql.twitch.tv^$path=*/upload*
+||gql.twitch.tv^$path=*/broadcast*
+
+# Block Twitch mobile app upload endpoints
+||mobile-ingest.twitch.tv^
+||mobile-upload.twitch.tv^
+
+# Block Twitch clip creation and upload
+||clips-media-assets.twitch.tv^
+||clips-media-assets2.twitch.tv^
+
+# Block third-party streaming software endpoints
+||pubsub-edge.twitch.tv^
+||irc-ws.chat.twitch.tv^
+
+# Alternative approach - Block all Twitch streaming infrastructure (more aggressive)
+# Uncomment these lines if you want to block all streaming capabilities
+# ||*.ingest.twitch.tv^
+# ||*.live.twitch.tv^
+# ||*.broadcast.twitch.tv^
+
+# AdGuard Home Filters to Block TikTok Uploads
+# Add these rules to your AdGuard Home custom filtering rules
+
+# Block TikTok upload endpoints
+||upload.tiktokcdn.com^
+||upload-va.tiktokv.com^
+||upload-sg.tiktokv.com^
+||upload.musical.ly^
+||upload.tiktok.com^
+||mon.tiktokv.com^
+||mon-va.tiktokv.com^
+
+# Block TikTok API endpoints related to uploads
+||api.tiktokv.com^$path=/aweme/v*/upload/
+||api-va.tiktokv.com^$path=/aweme/v*/upload/
+||api-sg.tiktokv.com^$path=/aweme/v*/upload/
+||api16-normal-c-useast1a.tiktokv.com^$path=/aweme/v*/upload/
+||api19-normal-c-useast1a.tiktokv.com^$path=/aweme/v*/upload/
+
+# Block video processing and CDN upload domains
+||sf16-website-login.neutral.ttwstatic.com^
+||sf16-va.larksuitecdn.com^$path=*/upload*
+||p16-va.tiktokcdn.com^$path=*/upload*
+||p19-va.tiktokcdn.com^$path=*/upload*
+
+# Block mobile app upload endpoints
+||mobile.tiktokv.com^$path=/aweme/v*/upload/
+||mobile-va.tiktokv.com^$path=/aweme/v*/upload/
+
+# AdGuard Home Filters to Block Instagram Uploads
+# Add these rules to your AdGuard Home custom filtering rules
+
+# Block Instagram upload endpoints
+||upload.instagram.com^
+||upload-instagram.com^
+||rupload.facebook.com^
+||upload.cdninstagram.com^
+
+# Block Instagram media upload infrastructure
+||scontent.cdninstagram.com^$path=*/upload*
+||scontent-*.cdninstagram.com^$path=*/upload*
+||instagram.c10r.facebook.com^$path=*/upload*
+
+# Block Instagram API upload endpoints
+||i.instagram.com^$path=/api/v1/upload/
+||i.instagram.com^$path=/api/v1/media/
+||i.instagram.com^$path=/api/v1/create/
+||graph.instagram.com^$path=*/media
+||api.instagram.com^$path=*/upload*
+
+# Block Instagram Stories upload
+||i.instagram.com^$path=/api/v1/media/configure_to_story/
+||i.instagram.com^$path=/api/v1/media/configure_to_reel/
+||i.instagram.com^$path=/api/v1/media/story_media_seen/
+
+# Block Instagram Reels upload
+||i.instagram.com^$path=/api/v1/clips/
+||i.instagram.com^$path=/api/v1/media/configure_to_clips/
+
+# Block Instagram IGTV upload
+||i.instagram.com^$path=/api/v1/media/configure_to_igtv/
+||i.instagram.com^$path=/api/v1/igtv/
+
+# Block Instagram video processing
+||video.cdninstagram.com^$path=*/upload*
+||video-*.cdninstagram.com^$path=*/upload*
+
+# Block Facebook/Meta upload infrastructure (used by Instagram)
+||upload.facebook.com^
+||external.xx.fbcdn.net^$path=*/upload*
+||scontent.xx.fbcdn.net^$path=*/upload*
+||rupload.facebook.com^
+
+# Block Instagram messaging/DM media uploads
+||i.instagram.com^$path=/api/v1/direct_v2/
+||i.instagram.com^$path=/api/v1/media/configure_to_direct/
+
+# Block Instagram Live streaming
+||i.instagram.com^$path=/api/v1/live/
+||live-upload.instagram.com^
+||rtmp-api.instagram.com^
+
+# Block Instagram Creator Studio uploads
+||business.facebook.com^$path=*/instagram*
+||creators.instagram.com^$path=*/upload*
+
+
+
